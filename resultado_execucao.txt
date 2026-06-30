@@ -1,0 +1,66 @@
+====================================================
+        DEMONSTRAÇÃO DAS OPERAÇÕES DA PILHA         
+====================================================
+1) Conceito de Pilha (LIFO):
+   Uma Pilha (Stack) é uma estrutura de dados linear
+   onde a inserção e a remoção de elementos ocorrem
+   no mesmo extremo, denominado "topo".
+   O último elemento a entrar é o primeiro a sair.
+====================================================
+
+2) Inicializando uma pilha vazia...
+=== A Pilha está Vazia ===
+3) Tentando visualizar o topo de uma pilha vazia:
+   Topo atual: Nenhum elemento (Pilha Vazia)
+
+4) Tentando desempilhar de uma pilha vazia:
+   Resultado do desempilhamento: Nenhum (Pilha Vazia)
+
+5) Empilhando elementos: "Prato A", "Prato B", "Prato C"
+   -> Empilhando: "Prato A"
+   -> Empilhando: "Prato B"
+   -> Empilhando: "Prato C"
+
+6) Mostrar todos os elementos da pilha:
+
+================== PILHA ==================
+  [Topo]
+  -> | Prato C |
+  -> | Prato B |
+  -> | Prato A |
+  [Base]
+===========================================
+
+7) Mostrar o topo da pilha (Peek):
+   Topo atual: "Prato C"
+
+8) Desempilhando um elemento (Pop):
+   Elemento removido: "Prato C"
+
+9) Mostrar todos os elementos após o primeiro desempilhamento:
+
+================== PILHA ==================
+  [Topo]
+  -> | Prato B |
+  -> | Prato A |
+  [Base]
+===========================================
+
+10) Mostrar o novo topo da pilha:
+    Topo atual: "Prato B"
+
+11) Empilhando um novo elemento: "Prato D"
+
+12) Mostrar todos os elementos final:
+
+================== PILHA ==================
+  [Topo]
+  -> | Prato D |
+  -> | Prato B |
+  -> | Prato A |
+  [Base]
+===========================================
+
+====================================================
+             FIM DA DEMONSTRAÇÃO                    
+====================================================
